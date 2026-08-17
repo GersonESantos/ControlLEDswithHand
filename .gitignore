@@ -1,3 +1,6 @@
+# Downloaded MediaPipe model (fetch via CLAUDE.md instructions)
+*.task
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
