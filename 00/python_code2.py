@@ -24,8 +24,8 @@ HAND_CONNECTIONS = [
     (0, 17),                                 # palm base
 ]
 
-# Initialize serial communication with Arduino
-arduino = serial.Serial(port='COM5', baudrate=9600, timeout=1)
+# Initialize serial communication with Arduino (Porta COM3)
+arduino = serial.Serial(port='COM3', baudrate=9600, timeout=1)
 time.sleep(2)  # Wait for the serial connection to initialize
 
 # Initialize Mediapipe HandLandmarker
